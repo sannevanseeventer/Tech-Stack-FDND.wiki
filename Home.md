@@ -1,6 +1,6 @@
 **🚏 Vind je weg door het proces**
 
-1. [Analyseren 🔍](https://github.com/sannevanseeventer/SPATwater-2.0/wiki/1.Analyseren)
+1. [Analyseren] 🔍 (https://github.com/sannevanseeventer/SPATwater-2.0/wiki/1.Analyseren)
 
 2. [Ontwerpen ✍🏼](https://github.com/sannevanseeventer/SPATwater-2.0/wiki/2.Ontwerpen)
 
